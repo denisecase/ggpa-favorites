@@ -1,5 +1,7 @@
 # GGPa Favorites
 
+> List of 598 of GGPa's favorite songs
+
 ![music](images/music_image_chat_gpt_2026.png)
 
 ## American Standards
